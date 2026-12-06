@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUMIÈRE ESTATES | Ultra-Luxury Real Estate & Architectural Masterpieces</title>
+  <meta name="description" content="Discover bespoke architectural residences, sky penthouses, and private waterfront estates in prestigious enclaves. Full bilingual English and Bangla advisory.">
+  <meta name="theme-color" content="#070B14">
+
+  <!-- Open Graph & Meta -->
+  <meta property="og:title" content="LUMIÈRE ESTATES | Ultra-Luxury Real Estate">
+  <meta property="og:description" content="Curating Architectural Masterpieces & High-Yield Luxury Living in Gulshan, Baridhara & Global Enclaves.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LUMIÈRE ESTATES | Ultra-Luxury Real Estate">
+  <meta name="twitter:description" content="Curating Architectural Masterpieces & High-Yield Luxury Living in Gulshan, Baridhara & Global Enclaves.">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Canonical & Bilingual Alternates -->
+  <link rel="canonical" href="http://localhost:3000/">
+  <link rel="alternate" hreflang="en" href="http://localhost:3000/?lang=en">
+  <link rel="alternate" hreflang="bn" href="http://localhost:3000/?lang=bn">
+  <link rel="alternate" hreflang="x-default" href="http://localhost:3000/">
+
+  <!-- High-Priority LCP Hero Image Preload -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85" fetchpriority="high">
+
+  <!-- Structured Data: RealEstateAgent Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "RealEstateAgent",
+    "name": "Lumière Estates",
+    "url": "http://localhost:3000/",
+    "logo": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=400&q=80",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+    "description": "Bespoke ultra-prime real estate advisory specializing in landmark sky-manors, waterfront villas, and trophy estates across Gulshan 2, Baridhara, and Banani.",
+    "telephone": "+88029885544",
+    "priceRange": "$$$$",
+    "currenciesAccepted": "BDT, USD",
+    "paymentAccepted": "Bank Transfer, Escrow",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Lumière Tower, Level 18, Road 79, Gulshan 2 Diplomatic Zone",
+      "addressLocality": "Dhaka",
+      "postalCode": "1212",
+      "addressCountry": "BD"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 23.7925,
+      "longitude": 90.4178
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      "opens": "09:00",
+      "closes": "20:00"
+    }
+  }
+  </script>
+
+  <!-- Google Fonts: Cormorant Garamond, Hind Siliguri, Plus Jakarta Sans, Cinzel, Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Lenis Smooth Scroll CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+
+  <!-- Tailwind CSS Play CDN with Luxury Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#070B14',
+              900: '#0B1120',
+              800: '#111A2E',
+              700: '#1C2945'
+            },
+            gold: {
+              300: '#F5DE98',
+              400: '#E5C067',
+              500: '#D4AF37',
+              600: '#B89326',
+              700: '#917217'
+            },
+            cream: {
+              50: '#FAF8F5',
+              100: '#F4EFEA',
+              200: '#E7DFD5'
+            }
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            bangla: ['Hind Siliguri', 'sans-serif'],
+            numbers: ['Cinzel', 'Space Grotesk', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-bg-primary theme-text-primary selection:bg-gold-500 selection:text-navy-950">
+
+  <!-- Top Announcement & Live Internet Exchange Rate Bar -->
+  <div class="border-b theme-border py-1.5 px-4 sm:px-6 lg:px-8 text-[11px] theme-text-secondary" style="background: var(--topbar-bg);">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-4 sm:gap-6">
+        <span class="flex items-center gap-1.5 hover:text-gold-400 transition-colors">
+          <i class="fa-solid fa-phone text-gold-400 text-[10px]"></i>
+          <span id="topbar-hotline" class="num-font">+880 (02) 988-5544</span>
+        </span>
+        <span class="hidden sm:flex items-center gap-1.5">
+          <i class="fa-solid fa-location-dot text-gold-400 text-[10px]"></i>
+          <span id="topbar-location">Gulshan 2 Diplomatic Zone, Dhaka</span>
+        </span>
+      </div>
+      
+      <!-- Live USD/BDT Internet Exchange Rate Indicator -->
+      <div class="flex items-center gap-4 sm:gap-6">
+        <span class="flex items-center gap-1.5 text-gold-500 font-bold num-font" title="Live Internet Rate">
+          <span class="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+          <span id="topbar-rate">1 USD ≈ ৳121.85 BDT (Live)</span>
+        </span>
+        <a href="#contact" class="hover:text-gold-400 transition-colors flex items-center gap-1">
+          <span>Private Client Inquiry</span>
+          <i class="fa-solid fa-arrow-right text-[9px]"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Luxury Navigation Bar (Always Visible, Responsive) -->
+  <header id="main-nav" class="sticky top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+      <!-- Brand Logo -->
+      <a href="#hero" class="flex items-center gap-2.5 sm:gap-3 group flex-shrink-0">
+        <span class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-400 group-hover:scale-105 group-hover:bg-gold-500 group-hover:text-navy-950 transition-all duration-300">
+          <i class="fa-solid fa-gem text-base"></i>
+        </span>
+        <div class="flex flex-col">
+          <span class="text-xl sm:text-2xl font-serif font-bold tracking-wider theme-text-primary group-hover:text-gold-400 transition-colors">
+            LUMIÈRE
+          </span>
+          <span class="text-[9px] uppercase tracking-[0.25em] text-gold-500 -mt-1 font-semibold">
+            ESTATES
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu (Home, Services, Contact) -->
+      <nav class="hidden lg:flex items-center gap-7 xl:gap-9 text-xs xl:text-sm font-medium theme-text-secondary">
+        <a href="#hero" id="nav-home" class="nav-link hover:text-gold-400 transition-colors">Home</a>
+        <a href="#services" id="nav-services" class="nav-link hover:text-gold-400 transition-colors">Services</a>
+        <a href="#contact" id="nav-contact" class="nav-link hover:text-gold-400 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Utility Actions (Bangla/English ONLY in Header, Theme, Currency & VIP Tour) -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+        
+        <!-- Bangla / English Switcher (ONLY in Header as requested) -->
+        <button
+          id="lang-toggle-btn"
+          class="px-3 py-1.5 rounded-full border border-gold/40 bg-white/5 hover:bg-gold/15 text-xs font-semibold theme-text-primary transition-all flex items-center gap-1.5 shadow-sm"
+          title="Switch Language: English / বাংলা">
+          <i class="fa-solid fa-globe text-gold-400 text-xs"></i>
+          <span id="lang-indicator-en" class="font-bold text-gold-400">EN</span>
+          <span class="opacity-40">|</span>
+          <span id="lang-indicator-bn" class="opacity-70">বাং</span>
+        </button>
+
+        <!-- Light / Dark Mode Toggle Pill Button -->
+        <button
+          id="theme-toggle-btn"
+          class="px-3 py-1.5 rounded-full border theme-border bg-white/5 hover:bg-gold/15 text-xs font-semibold theme-text-primary transition-all flex items-center gap-1.5 shadow-sm"
+          title="Toggle Light / Dark Mode">
+          <i id="theme-icon" class="fa-solid fa-sun text-yellow-400 text-xs"></i>
+          <span id="theme-label" class="hidden sm:inline text-[11px]">Dark</span>
+        </button>
+
+        <!-- Live Currency Switcher (BDT / USD) -->
+        <button
+          id="currency-toggle-btn"
+          class="px-2.5 py-1.5 rounded-full border theme-border bg-white/5 hover:bg-gold/15 text-xs font-bold text-gold-400 num-font transition-all flex items-center justify-center shadow-sm"
+          title="Switch Currency (BDT / USD)">
+          BDT
+        </button>
+
+        <!-- VIP ROI & Mortgage Calculator Trigger -->
+        <button
+          id="open-calc-btn"
+          class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-gold/40 bg-white/5 hover:bg-gold/15 text-xs font-semibold theme-text-primary transition-all shadow-sm"
+          title="VIP Investment & Mortgage Calculator">
+          <i class="fa-solid fa-calculator text-gold-400 text-xs"></i>
+          <span id="calc-nav-label">ROI Calc</span>
+        </button>
+
+        <!-- VIP Tour CTA (Desktop) -->
+        <a
+          href="#contact"
+          id="nav-vip-tour-btn"
+          class="btn-gold btn-magnetic hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold tracking-wide uppercase shadow-lg">
+          <i class="fa-regular fa-calendar-check"></i>
+          <span>Book VIP Tour</span>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          id="mobile-menu-btn"
+          class="lg:hidden w-10 h-10 rounded-xl bg-white/5 border theme-border flex items-center justify-center theme-text-primary hover:text-gold-400 transition-colors">
+          <i class="fa-solid fa-bars-staggered text-lg"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu (Responsive) -->
+  <div id="mobile-nav-drawer" class="fixed inset-0 z-50 hidden">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-md"></div>
+    <div id="mobile-nav-panel" class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] theme-bg-surface border-l theme-border p-6 flex flex-col justify-between shadow-2xl">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b theme-border">
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-gem text-gold-400 text-lg"></i>
+            <span class="text-xl font-serif font-bold theme-text-primary">LUMIÈRE</span>
+          </div>
+          <button id="mobile-menu-close" class="w-8 h-8 rounded-lg bg-white/5 theme-text-secondary hover:theme-text-primary flex items-center justify-center">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+
+        <nav class="flex flex-col gap-4 mt-6 text-base font-medium">
+          <a href="#hero" id="mobile-nav-home" class="mobile-nav-link theme-text-secondary hover:text-gold-400 py-1 transition-colors">Home</a>
+          <a href="#services" id="mobile-nav-services" class="mobile-nav-link theme-text-secondary hover:text-gold-400 py-1 transition-colors">Services</a>
+          <a href="#contact" id="mobile-nav-contact" class="mobile-nav-link theme-text-secondary hover:text-gold-400 py-1 transition-colors">Contact</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t theme-border space-y-3">
+        <button id="mobile-open-calc-btn" class="w-full py-2.5 px-4 rounded-xl border border-gold/40 bg-white/5 text-gold-400 font-semibold text-xs flex items-center justify-center gap-2">
+          <i class="fa-solid fa-calculator"></i>
+          <span id="mobile-calc-nav-label">ROI & Mortgage Calculator</span>
+        </button>
+        <a href="#contact" class="mobile-nav-link btn-gold w-full py-3 rounded-xl text-center font-bold text-xs uppercase tracking-wider block">
+          Book VIP Tour
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION (Adjusted Fluid Text, Dynamic Search & High-End Visuals)
+         ========================================================================== -->
+    <section id="hero" class="relative min-h-[90vh] flex items-center justify-center pt-12 pb-16 overflow-hidden">
+      
+      <!-- Background Visual (Switchable with smooth crossfade) -->
+      <div class="absolute inset-0 z-0 overflow-hidden">
+        <img
+          id="hero-bg-image"
+          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85"
+          alt="Luxury Waterfront Estate"
+          class="hero-bg-img w-full h-[125%] object-cover object-center scale-105 transition-opacity duration-700"
+          loading="eager"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-black/85 via-black/60 to-black/85"></div>
+      </div>
+
+      <!-- Main Hero Content Wrapper -->
+      <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
+        
+        <!-- Eyebrow Pill Badge -->
+        <div class="hero-badge-anim mb-4 sm:mb-6">
+          <span id="hero-badge-text" class="pill-badge backdrop-blur-md">
+            ✦ PRIVATE RESIDENTIAL REGISTRY • DHAKA & GLOBAL ENCLAVES
+          </span>
+        </div>
+
+        <!-- Headline (Adjusted Typography for Fluid Responsiveness & Anti-Clipping) -->
+        <h1 class="hero-headline text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold tracking-tight text-white max-w-5xl leading-[1.28] sm:leading-[1.24] lg:leading-[1.2] mb-6 overflow-visible py-2">
+          <span class="hero-title-line block gold-gradient-text py-1 px-1 overflow-visible" id="hero-title-line-1">
+            Sculpting Horizons.
+          </span>
+          <span class="hero-title-line block text-white py-1 px-1 overflow-visible" id="hero-title-line-2">
+            Defining Luxury Living.
+          </span>
+        </h1>
+
+        <!-- Subtitle (Adjusted readable width and line-height) -->
+        <p id="hero-subtitle" class="hero-subtitle-anim text-xs sm:text-sm md:text-base text-gray-200 max-w-2xl mx-auto font-light leading-relaxed mb-6 px-2">
+          Direct off-market access to Dhaka’s most coveted architectural masterpieces, sky penthouses, and private diplomatic estates across Gulshan 2, Baridhara, and Banani.
+        </p>
+
+        <!-- Trust Pillars (Responsive Wrapping) -->
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-5 text-[11px] sm:text-xs text-gold-300 font-medium mb-8">
+          <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-gold-400"></i> <span id="hero-pillar-1">100% Vetted Clean Titles</span></span>
+          <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-gold-400"></i> <span id="hero-pillar-2">Off-Market Discretion</span></span>
+          <span class="flex items-center gap-1.5"><i class="fa-solid fa-award text-gold-400"></i> <span id="hero-pillar-3">Forensic Architectural Review</span></span>
+        </div>
+
+        <!-- Search Command Center (Fully Responsive) -->
+        <div class="hero-search-anim w-full max-w-4xl glass-card rounded-3xl p-4 sm:p-5 shadow-2xl">
+          
+          <!-- Search Intent Tabs -->
+          <div class="flex items-center gap-2 mb-4 pb-3 border-b theme-border overflow-x-auto">
+            <button type="button" class="search-tab-btn active px-4 py-1.5 rounded-full text-xs font-bold transition-all bg-gold-500 text-navy-950 flex-shrink-0" data-intent="buy">
+              <i class="fa-solid fa-building mr-1"></i> <span id="tab-buy">Buy Exclusive</span>
+            </button>
+            <button type="button" class="search-tab-btn px-4 py-1.5 rounded-full text-xs font-semibold theme-text-secondary hover:text-gold-400 transition-all flex-shrink-0" data-intent="rent">
+              <i class="fa-solid fa-key mr-1"></i> <span id="tab-rent">Luxury Leasing</span>
+            </button>
+            <button type="button" class="search-tab-btn px-4 py-1.5 rounded-full text-xs font-semibold theme-text-secondary hover:text-gold-400 transition-all flex-shrink-0" data-intent="invest">
+              <i class="fa-solid fa-chart-line mr-1"></i> <span id="tab-invest">Commercial & Land</span>
+            </button>
+          </div>
+
+          <!-- Main Search Form (Stack on Mobile, Grid on Tablet/Desktop) -->
+          <form id="hero-search-form" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-center">
+            
+            <!-- Location Input -->
+            <div class="flex items-center gap-2.5 px-4 py-3 rounded-2xl theme-input border text-left">
+              <i class="fa-solid fa-magnifying-glass text-gold-400 text-sm flex-shrink-0"></i>
+              <input
+                type="text"
+                id="search-location"
+                placeholder="Location (e.g. Gulshan 2)..."
+                class="w-full bg-transparent border-none text-xs sm:text-sm theme-text-primary focus:outline-none"
+              />
+            </div>
+
+            <!-- Property Type Select -->
+            <div class="flex items-center gap-2.5 px-4 py-3 rounded-2xl theme-input border text-left">
+              <i class="fa-solid fa-city text-gold-400 text-sm flex-shrink-0"></i>
+              <select id="search-type" class="w-full bg-transparent border-none text-xs sm:text-sm theme-text-primary focus:outline-none cursor-pointer">
+                <option value="all">All Property Types</option>
+                <option value="apartment">Luxury Apartments</option>
+                <option value="villa">Waterfront Villas</option>
+                <option value="penthouse">Sky Penthouses</option>
+                <option value="commercial">Commercial Hubs</option>
+                <option value="land">Prime Estates</option>
+              </select>
+            </div>
+
+            <!-- Price Tier Select -->
+            <div class="flex items-center gap-2.5 px-4 py-3 rounded-2xl theme-input border text-left">
+              <i class="fa-solid fa-coins text-gold-400 text-sm flex-shrink-0"></i>
+              <select id="search-price" class="w-full bg-transparent border-none text-xs sm:text-sm theme-text-primary num-font focus:outline-none cursor-pointer">
+                <option value="all">Any Price Range</option>
+                <option value="tier1">Under ৳10 Cr / $850K</option>
+                <option value="tier2">৳10 Cr - ৳20 Cr ($850K - $1.7M)</option>
+                <option value="tier3">Above ৳20 Cr / $1.7M+</option>
+              </select>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              class="btn-gold btn-magnetic w-full py-3.5 px-6 rounded-2xl font-bold text-xs uppercase tracking-wider text-navy-950 flex items-center justify-center gap-2 shadow-xl">
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+              <span id="search-btn-text">Explore Residences</span>
+            </button>
+          </form>
+
+          <!-- Quick Location Shortcuts -->
+          <div class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mt-4 pt-3 border-t theme-border text-xs">
+            <span id="quick-loc-label" class="theme-text-secondary font-medium">Prime Enclaves:</span>
+            <button type="button" class="quick-loc-pill px-2.5 py-1 rounded-full bg-white/5 hover:bg-gold-500 hover:text-navy-950 border theme-border theme-text-secondary transition-all" data-loc="Gulshan 2">Gulshan 2</button>
+            <button type="button" class="quick-loc-pill px-2.5 py-1 rounded-full bg-white/5 hover:bg-gold-500 hover:text-navy-950 border theme-border theme-text-secondary transition-all" data-loc="Baridhara">Baridhara</button>
+            <button type="button" class="quick-loc-pill px-2.5 py-1 rounded-full bg-white/5 hover:bg-gold-500 hover:text-navy-950 border theme-border theme-text-secondary transition-all" data-loc="Banani">Banani Platinum</button>
+            <button type="button" class="quick-loc-pill px-2.5 py-1 rounded-full bg-white/5 hover:bg-gold-500 hover:text-navy-950 border theme-border theme-text-secondary transition-all" data-loc="Dhanmondi">Dhanmondi Lake</button>
+            <button type="button" class="quick-loc-pill px-2.5 py-1 rounded-full bg-white/5 hover:bg-gold-500 hover:text-navy-950 border theme-border theme-text-secondary transition-all" data-loc="Purbachal">Purbachal Sector 1</button>
+          </div>
+
+        </div>
+
+        <!-- Hero Background Switcher Thumbnails -->
+        <div class="flex items-center gap-2 sm:gap-3 mt-7">
+          <span class="text-[11px] text-gray-300 uppercase tracking-widest hidden sm:inline">Visuals:</span>
+          <button class="hero-thumb-btn active px-3 py-1 rounded-full bg-black/60 border border-gold-400 text-[11px] font-semibold text-gold-300 flex items-center gap-1.5" data-bg="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85">
+            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+            <span>Waterfront Villa</span>
+          </button>
+          <button class="hero-thumb-btn px-3 py-1 rounded-full bg-black/60 border border-white/20 text-[11px] font-semibold text-gray-200 hover:text-white flex items-center gap-1.5" data-bg="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85">
+            <span class="w-2 h-2 rounded-full bg-slate-400"></span>
+            <span>Sky Penthouse</span>
+          </button>
+          <button class="hero-thumb-btn px-3 py-1 rounded-full bg-black/60 border border-white/20 text-[11px] font-semibold text-gray-200 hover:text-white flex items-center gap-1.5" data-bg="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=85">
+            <span class="w-2 h-2 rounded-full bg-slate-400"></span>
+            <span>Glass Villa</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FEATURED PROPERTIES SECTION (Solved Headings & Contrast)
+         ========================================================================== -->
+    <section id="featured" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <span id="featured-tag" class="pill-badge mb-3">Handpicked Portfolio</span>
+        <h2 id="featured-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight mb-4 leading-tight">
+          Featured Architectural Marvels
+        </h2>
+        <p id="featured-desc" class="theme-text-secondary text-sm sm:text-base leading-relaxed">
+          Each residence is an exemplar of structural grace, private security, and bespoke finishing.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12">
+        <button data-filter="all" id="filter-all" class="property-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold transition-all bg-gold-500 text-navy-950 shadow-md">
+          All Listings
+        </button>
+        <button data-filter="penthouse" id="filter-penthouse" class="property-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold transition-all bg-white/5 theme-text-secondary hover:bg-gold-500 hover:text-navy-950 border theme-border">
+          Penthouses
+        </button>
+        <button data-filter="villa" id="filter-villa" class="property-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold transition-all bg-white/5 theme-text-secondary hover:bg-gold-500 hover:text-navy-950 border theme-border">
+          Villas
+        </button>
+        <button data-filter="apartment" id="filter-apartment" class="property-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold transition-all bg-white/5 theme-text-secondary hover:bg-gold-500 hover:text-navy-950 border theme-border">
+          Apartments
+        </button>
+        <button data-filter="commercial" id="filter-commercial" class="property-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold transition-all bg-white/5 theme-text-secondary hover:bg-gold-500 hover:text-navy-950 border theme-border">
+          Commercial
+        </button>
+        <button data-filter="land" id="filter-land" class="property-filter-btn px-5 py-2 rounded-full text-xs uppercase tracking-wider font-semibold transition-all bg-white/5 theme-text-secondary hover:bg-gold-500 hover:text-navy-950 border theme-border">
+          Land
+        </button>
+      </div>
+
+      <!-- Properties Grid -->
+      <div id="properties-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Injected via app.js -->
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PROPERTY CATEGORIES
+         ========================================================================== -->
+    <section id="categories" class="py-20 theme-bg-secondary border-y theme-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-3xl mx-auto mb-14">
+          <span id="categories-tag" class="pill-badge mb-3">Distinct Asset Classes</span>
+          <h2 id="categories-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight mb-4 leading-tight">
+            Explore By Category
+          </h2>
+          <p id="categories-desc" class="theme-text-secondary text-sm sm:text-base leading-relaxed">
+            From tranquil lakefront sanctuaries to high-yield commercial headquarters.
+          </p>
+        </div>
+
+        <div id="categories-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Injected via app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         ABOUT / WHY CHOOSE US
+         ========================================================================== -->
+    <section id="about" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <!-- Left Visual -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative h-[420px] sm:h-[520px] rounded-3xl overflow-hidden shadow-2xl border theme-border">
+            <img
+              src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80"
+              alt="Lumière Architectural Detail"
+              class="about-parallax-img w-full h-[120%] object-cover"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          </div>
+
+          <div class="absolute -bottom-5 -right-5 sm:bottom-6 sm:right-6 glass-card p-5 rounded-2xl border border-gold/40 shadow-2xl max-w-xs">
+            <div class="flex items-center gap-4">
+              <span class="w-12 h-12 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center text-2xl font-bold flex-shrink-0">
+                <i class="fa-solid fa-award"></i>
+              </span>
+              <div>
+                <p id="about-badge-years" class="text-sm font-bold theme-text-primary num-font">18+ Years Excellence</p>
+                <p class="text-xs text-gold-500">Pinnacle Real Estate Advisory</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Story & Animated Counters -->
+        <div class="lg:col-span-6">
+          <span id="about-tag" class="pill-badge mb-3">The Lumière Benchmark</span>
+          <h2 id="about-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight mb-5 leading-tight">
+            Pioneering The Benchmark of Elite Living
+          </h2>
+          <p id="about-p1" class="theme-text-primary text-sm sm:text-base leading-relaxed mb-4">
+            For over eighteen years, Lumière Estates has redefined ultra-prime real estate advisory across the subcontinent and international capitals. We bridge visionary architecture with discerning capital.
+          </p>
+          <p id="about-p2" class="theme-text-secondary text-sm leading-relaxed mb-6">
+            Every property in our private registry undergoes forensic legal audits, architectural vetting, and bespoke valuation analysis before introduction to our esteemed clientele.
+          </p>
+
+          <div class="p-6 rounded-2xl bg-white/5 border-l-2 border-gold-400 my-7 border theme-border">
+            <blockquote id="about-quote" class="text-base sm:text-lg font-serif italic text-gold-400 mb-3 leading-relaxed">
+              “True luxury is not merely expensive; it is irreplaceable craftsmanship, privacy, and peace of mind.”
+            </blockquote>
+            <div>
+              <p id="about-founder-name" class="font-bold theme-text-primary text-sm">Nafisur Rahman, FRICS</p>
+              <p id="about-founder-title" class="text-xs theme-text-secondary">Founder & Chief Executive Officer</p>
+            </div>
+          </div>
+
+          <!-- Counters Grid -->
+          <div class="grid grid-cols-2 gap-6 pt-4 border-t theme-border">
+            <div>
+              <div class="text-3xl sm:text-4xl font-serif font-bold text-gold-400">
+                <span class="stat-counter-number num-font" data-target="4850" data-prefix="৳" data-suffix="Cr+">0</span>
+              </div>
+              <p id="counter-label-0" class="text-xs theme-text-secondary mt-1 uppercase tracking-wider font-medium">Properties Transacted</p>
+            </div>
+            <div>
+              <div class="text-3xl sm:text-4xl font-serif font-bold text-gold-400">
+                <span class="stat-counter-number num-font" data-target="1250" data-prefix="" data-suffix="+">0</span>
+              </div>
+              <p id="counter-label-1" class="text-xs theme-text-secondary mt-1 uppercase tracking-wider font-medium">High-Net-Worth Clients</p>
+            </div>
+            <div>
+              <div class="text-3xl sm:text-4xl font-serif font-bold text-gold-400">
+                <span class="stat-counter-number num-font" data-target="18" data-prefix="" data-suffix="+">0</span>
+              </div>
+              <p id="counter-label-2" class="text-xs theme-text-secondary mt-1 uppercase tracking-wider font-medium">Years of Market Mastery</p>
+            </div>
+            <div>
+              <div class="text-3xl sm:text-4xl font-serif font-bold text-gold-400">
+                <span class="stat-counter-number num-font" data-target="99.4" data-prefix="" data-suffix="%">0</span>
+              </div>
+              <p id="counter-label-3" class="text-xs theme-text-secondary mt-1 uppercase tracking-wider font-medium">Client Satisfaction Score</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         REDESIGNED SHOWCASE SECTION (Interactive Flagship Architectural Stage & HUD)
+         ========================================================================== -->
+    <section id="showcase-section" class="py-24 theme-bg-secondary relative overflow-hidden border-t theme-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <span id="showcase-tag" class="pill-badge mb-3">✦ PRIVATE MASTERPIECE REGISTRY</span>
+          <h2 id="showcase-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight leading-tight mb-4">
+            The Architectural Masterpiece Gallery
+          </h2>
+          <p id="showcase-desc" class="theme-text-secondary text-sm sm:text-base leading-relaxed">
+            Experience our signature portfolio of landmark sky-manors, private waterfront villas, and trophy estates.
+          </p>
+        </div>
+
+        <!-- Trophy Residence Switcher Tabs -->
+        <div class="flex items-center justify-start lg:justify-center gap-2 sm:gap-3 mb-8 overflow-x-auto pb-3" id="showcase-tabs-container">
+          <!-- Dynamically populated via app.js -->
+        </div>
+
+        <!-- Master Interactive Visual Stage -->
+        <div class="relative rounded-3xl overflow-hidden glass-card border theme-border shadow-2xl mb-10 min-h-[520px] lg:min-h-[600px] flex flex-col justify-between p-6 sm:p-10" id="showcase-stage">
+          
+          <!-- Background Visual with Smooth Transition -->
+          <div class="absolute inset-0 z-0 overflow-hidden">
+            <img
+              id="showcase-stage-img"
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85"
+              alt="Architectural Masterpiece"
+              class="w-full h-full object-cover transition-opacity duration-700 ease-out"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/50 to-black/60"></div>
+          </div>
+
+          <!-- Top Stage Bar: Number, Badge & Day/Twilight Toggles -->
+          <div class="relative z-10 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <span id="showcase-number" class="text-3xl sm:text-4xl font-serif font-bold text-gold-400 num-font">01</span>
+              <span id="showcase-accent-badge" class="pill-badge bg-black/80 backdrop-blur-md text-[10px] sm:text-xs text-gold-300">
+                Private Rooftop Deck & Helipad Access
+              </span>
+            </div>
+
+            <!-- Day / Twilight Lighting Mode Toggle -->
+            <div class="flex items-center gap-1.5 p-1 rounded-full bg-black/70 backdrop-blur-md border border-white/20 shadow-md">
+              <button id="showcase-view-day" class="showcase-lighting-btn active px-3 py-1 rounded-full text-xs font-semibold bg-gold-500 text-navy-950 transition-all flex items-center gap-1.5">
+                <i class="fa-solid fa-sun text-[10px]"></i>
+                <span id="showcase-day-label">Daylight View</span>
+              </button>
+              <button id="showcase-view-twilight" class="showcase-lighting-btn px-3 py-1 rounded-full text-xs font-semibold text-gray-300 hover:text-white transition-all flex items-center gap-1.5">
+                <i class="fa-solid fa-moon text-[10px]"></i>
+                <span id="showcase-twilight-label">Twilight Ambient</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Bottom HUD Panel: Info, Live Converted Valuation & Action CTAs -->
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pt-12">
+            <div class="lg:col-span-7">
+              <div class="flex items-center gap-2 text-xs font-bold text-gold-400 uppercase tracking-widest mb-2">
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="showcase-location">Gulshan 2 Lakefront Promenade, Dhaka</span>
+              </div>
+              <h3 id="showcase-heading" class="text-2xl sm:text-4xl font-serif font-bold text-white mb-3 leading-tight">
+                The Sovereign Horizon Sky-Manor
+              </h3>
+              <p id="showcase-specs-text" class="text-gray-200 text-xs sm:text-sm mb-4 leading-relaxed num-font">
+                7,800 sq.ft • 5 Royal Suites • Cantilevered Sky Pool • Helipad
+              </p>
+
+              <!-- Verified Amenity Pills Grid -->
+              <div id="showcase-features-container" class="flex flex-wrap gap-2">
+                <!-- Injected via app.js -->
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col items-start lg:items-end justify-between gap-5">
+              <div class="text-left lg:text-right">
+                <p class="text-[11px] text-gray-300 uppercase tracking-widest font-medium">Confidential Valuation</p>
+                <div id="showcase-price" class="text-2xl sm:text-4xl font-serif font-bold text-gold-400 num-font drop-shadow-md">
+                  <!-- Calculated dynamically via live internet rate -->
+                </div>
+                <p id="showcase-architect" class="text-xs text-gray-300 mt-1">Architecture by Studio Foster & Zaha Partners</p>
+              </div>
+
+              <!-- Action CTAs -->
+              <div class="flex flex-wrap items-center gap-3 w-full sm:w-auto">
+                <a href="#contact" id="showcase-book-btn" class="btn-gold flex-1 sm:flex-initial px-6 py-3 rounded-2xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2 shadow-xl">
+                  <i class="fa-regular fa-calendar-check"></i>
+                  <span id="showcase-book-label">Schedule Private Showing</span>
+                </a>
+                <button id="showcase-dossier-btn" class="flex-1 sm:flex-initial px-5 py-3 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all">
+                  <i class="fa-solid fa-file-pdf text-gold-400"></i>
+                  <span id="showcase-dossier-label">Dossier (PDF)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Showcase Thumbnails Grid Below -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="showcase-thumbnails-grid">
+          <!-- Injected via app.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         SERVICES SECTION
+         ========================================================================== -->
+    <section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span id="services-tag" class="pill-badge mb-3">Comprehensive Advisory</span>
+        <h2 id="services-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight mb-4 leading-tight">
+          Bespoke Services For Discerning Clients
+        </h2>
+        <p id="services-desc" class="theme-text-secondary text-sm sm:text-base leading-relaxed">
+          End-to-end luxury asset consulting tailored for investors, diplomats, and families.
+        </p>
+      </div>
+
+      <div id="services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Injected via app.js -->
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         TESTIMONIALS SECTION
+         ========================================================================== -->
+    <section id="testimonials" class="py-20 theme-bg-secondary border-y theme-border relative">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span id="testimonials-tag" class="pill-badge mb-3">Distinguished Feedback</span>
+          <h2 id="testimonials-title" class="text-3xl sm:text-4xl font-serif font-bold theme-text-primary tracking-tight mb-3 leading-tight">
+            Endorsed By Industry Leaders & Diplomats
+          </h2>
+          <p id="testimonials-desc" class="theme-text-secondary text-xs sm:text-sm">
+            Hear from the individuals who entrusted us with their most valuable personal and corporate acquisitions.
+          </p>
+        </div>
+
+        <!-- Carousel Container -->
+        <div id="testimonials-container" class="relative py-6">
+          <!-- Injected via app.js -->
+        </div>
+
+        <!-- Controls -->
+        <div class="flex items-center justify-center gap-6 mt-6">
+          <button id="testi-prev" class="w-10 h-10 rounded-full border theme-border bg-white/5 hover:bg-gold-500 hover:text-navy-950 theme-text-primary flex items-center justify-center transition-all">
+            <i class="fa-solid fa-chevron-left text-xs"></i>
+          </button>
+          
+          <div class="flex items-center gap-2">
+            <button class="testimonial-dot h-2.5 rounded-full transition-all duration-300 bg-gold-500 w-8" data-index="0"></button>
+            <button class="testimonial-dot h-2.5 rounded-full transition-all duration-300 bg-gray-400/40 w-2.5" data-index="1"></button>
+            <button class="testimonial-dot h-2.5 rounded-full transition-all duration-300 bg-gray-400/40 w-2.5" data-index="2"></button>
+          </div>
+
+          <button id="testi-next" class="w-10 h-10 rounded-full border theme-border bg-white/5 hover:bg-gold-500 hover:text-navy-950 theme-text-primary flex items-center justify-center transition-all">
+            <i class="fa-solid fa-chevron-right text-xs"></i>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         AGENTS / TEAM SECTION
+         ========================================================================== -->
+    <section id="team" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <span id="team-tag" class="pill-badge mb-3">Our Private Advisors</span>
+        <h2 id="team-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight mb-4 leading-tight">
+          Guided By Seasoned Market Principals
+        </h2>
+        <p id="team-desc" class="theme-text-secondary text-sm sm:text-base leading-relaxed">
+          Meet the specialized brokers who maintain the highest standards of confidentiality, market intel, and client care.
+        </p>
+      </div>
+
+      <div id="team-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Injected via app.js -->
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         REDESIGNED CONTACT & VIP ADVISORY SECTION (Confidential Client Lounge)
+         ========================================================================== -->
+    <section id="contact" class="py-24 theme-bg-primary border-t theme-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <!-- Section Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span id="contact-tag" class="pill-badge mb-3">CONFIDENTIAL ADVISORY PROTOCOL</span>
+          <h2 id="contact-title" class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold theme-text-primary tracking-tight mb-4 leading-tight">
+            Initiate Dialogue With Our Senior Principals
+          </h2>
+          <p id="contact-subtitle" class="theme-text-secondary text-sm sm:text-base leading-relaxed">
+            Whether seeking a confidential off-market acquisition or disposing of an ultra-prime asset, our principals ensure forensic discretion and unmatched market intelligence.
+          </p>
+        </div>
+
+        <!-- Master Two Column Layout -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          
+          <!-- Left Column: Private Client Concierge & Direct Advisory Card -->
+          <div class="lg:col-span-5 space-y-6">
+            
+            <!-- Managing Principal Spotlight Card -->
+            <div class="glass-card p-6 sm:p-8 rounded-3xl border theme-border shadow-xl relative overflow-hidden">
+              <div class="flex items-center gap-4 mb-6">
+                <div class="relative w-16 h-16 rounded-2xl overflow-hidden border-2 border-gold-400 flex-shrink-0 shadow-lg">
+                  <img
+                    src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80"
+                    alt="Senior Principal"
+                    class="w-full h-full object-cover object-top"
+                  />
+                  <span class="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-navy-950" title="Available for VIP Consultation"></span>
+                </div>
+                <div>
+                  <h4 id="contact-principal-name" class="text-lg font-serif font-bold theme-text-primary">Nafisur Rahman, FRICS</h4>
+                  <p id="contact-principal-role" class="text-xs text-gold-500 font-semibold">Senior Founding Principal & CEO</p>
+                  <p class="text-[11px] theme-text-secondary">Fellow, Royal Institution of Chartered Surveyors</p>
+                </div>
+              </div>
+
+              <!-- Direct Hotline & Concierge Actions -->
+              <div class="space-y-3">
+                <a
+                  href="https://wa.me/8801711992001?text=Hello%20Mr.%20Rahman,%20I%20am%20requesting%20a%20confidential%20VIP%20advisory%20consultation%20with%20Lumiere%20Estates."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="w-full py-3.5 px-4 rounded-2xl bg-emerald-600/15 hover:bg-emerald-600 text-emerald-400 hover:text-white border border-emerald-500/30 font-semibold text-xs transition-all flex items-center justify-center gap-2.5">
+                  <i class="fa-brands fa-whatsapp text-lg"></i>
+                  <span>Direct Encrypted WhatsApp Concierge</span>
+                </a>
+
+                <a
+                  href="tel:+88029885544"
+                  class="w-full py-3 px-4 rounded-2xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 theme-text-primary border theme-border font-semibold text-xs transition-all flex items-center justify-center gap-2.5 num-font">
+                  <i class="fa-solid fa-phone text-gold-400"></i>
+                  <span id="office-phone">Direct Advisory Line: +880 (02) 988-5544</span>
+                </a>
+
+                <a
+                  href="mailto:private@lumiere-estates.com"
+                  class="w-full py-3 px-4 rounded-2xl bg-white/5 hover:bg-gold-500 hover:text-navy-950 theme-text-primary border theme-border font-semibold text-xs transition-all flex items-center justify-center gap-2.5">
+                  <i class="fa-solid fa-envelope text-gold-400"></i>
+                  <span>private@lumiere-estates.com</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Private Client Lounge Location Card -->
+            <div class="glass-card p-6 sm:p-8 rounded-3xl border theme-border shadow-xl space-y-5">
+              <div class="flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center flex-shrink-0 mt-1">
+                  <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <div>
+                  <h4 id="office-title" class="font-bold theme-text-primary text-sm">Private Client Lounge</h4>
+                  <p id="office-address-1" class="text-xs theme-text-secondary mt-1">Lumière Tower, Level 18</p>
+                  <p id="office-address-2" class="text-xs theme-text-secondary">Road 79, Gulshan 2 Diplomatic Zone, Dhaka 1212</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <span class="w-10 h-10 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center flex-shrink-0 mt-1">
+                  <i class="fa-regular fa-clock"></i>
+                </span>
+                <div>
+                  <h4 class="font-bold theme-text-primary text-sm">Consultation Hours</h4>
+                  <p id="office-hours" class="text-xs theme-text-secondary mt-1 num-font">Sun – Thu: 09:00 – 20:00 (Private Consultation by Prior Appointment)</p>
+                </div>
+              </div>
+
+              <!-- Trust & Security Protocol Badges -->
+              <div class="pt-4 border-t theme-border flex flex-wrap gap-2 text-[11px] theme-text-secondary">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border theme-border">
+                  <i class="fa-solid fa-lock text-gold-400"></i> NDA Protocol Active
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border theme-border">
+                  <i class="fa-solid fa-shield-halved text-gold-400"></i> RAJUK Registered #2026-A109
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border theme-border">
+                  <i class="fa-solid fa-gem text-gold-400"></i> ILHMS Certified
+                </span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Bespoke VIP Advisory Booking Form -->
+          <div class="lg:col-span-7">
+            <div class="glass-card p-6 sm:p-10 rounded-3xl border theme-border shadow-2xl">
+              
+              <!-- Intent Selector Header -->
+              <div class="mb-6">
+                <label id="form-intent-label" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-3">
+                  Advisory Scope / Intent
+                </label>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" id="contact-intent-pills">
+                  <button type="button" class="intent-pill-btn active py-2.5 px-3 rounded-xl text-xs font-bold bg-gold-500 text-navy-950 transition-all text-center" data-intent="Acquisition / Buying an Exclusive Asset">
+                    Buying Asset
+                  </button>
+                  <button type="button" class="intent-pill-btn py-2.5 px-3 rounded-xl text-xs font-semibold theme-text-secondary bg-white/5 border theme-border hover:bg-gold-500 hover:text-navy-950 transition-all text-center" data-intent="Disposition / Selling an Ultra-Prime Asset">
+                    Selling Asset
+                  </button>
+                  <button type="button" class="intent-pill-btn py-2.5 px-3 rounded-xl text-xs font-semibold theme-text-secondary bg-white/5 border theme-border hover:bg-gold-500 hover:text-navy-950 transition-all text-center" data-intent="Grade-A Commercial & Land Investment">
+                    Commercial
+                  </button>
+                  <button type="button" class="intent-pill-btn py-2.5 px-3 rounded-xl text-xs font-semibold theme-text-secondary bg-white/5 border theme-border hover:bg-gold-500 hover:text-navy-950 transition-all text-center" data-intent="Private Wealth & Portfolio Stewardship">
+                    Wealth Advisory
+                  </button>
+                </div>
+              </div>
+
+              <!-- Form Fields -->
+              <form id="contact-form" class="space-y-4">
+                <input type="hidden" id="selected-intent" value="Acquisition / Buying an Exclusive Asset">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label id="form-label-name" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-2">Full Name & Designation</label>
+                    <input
+                      type="text"
+                      id="contact-name"
+                      required
+                      placeholder="e.g. S. M. Farhan Chowdhury, Managing Director"
+                      class="w-full px-4 py-3 rounded-xl theme-input border focus:border-gold-400 text-sm focus:outline-none transition-colors"
+                    />
+                  </div>
+                  <div>
+                    <label id="form-label-email" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-2">Personal / Corporate Email</label>
+                    <input
+                      type="email"
+                      id="contact-email"
+                      required
+                      placeholder="name@company.com"
+                      class="w-full px-4 py-3 rounded-xl theme-input border focus:border-gold-400 text-sm focus:outline-none transition-colors"
+                    />
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label id="form-label-phone" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-2">Direct Phone / WhatsApp</label>
+                    <input
+                      type="tel"
+                      id="contact-phone"
+                      required
+                      placeholder="+880 1712 000 000"
+                      class="w-full px-4 py-3 rounded-xl theme-input border focus:border-gold-400 text-sm focus:outline-none transition-colors num-font"
+                    />
+                  </div>
+                  <div>
+                    <label id="form-label-enclave" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-2">Target Enclave of Interest</label>
+                    <select
+                      id="contact-enclave"
+                      class="w-full px-4 py-3 rounded-xl theme-input border focus:border-gold-400 text-sm focus:outline-none transition-colors cursor-pointer">
+                      <option value="Gulshan 2 Lakefront & Diplomatic Strip">Gulshan 2 Lakefront & Diplomatic Strip</option>
+                      <option value="Baridhara Diplomatic Enclave">Baridhara Diplomatic Enclave</option>
+                      <option value="Banani Platinum Row">Banani Platinum Row</option>
+                      <option value="Dhanmondi Lakefront Avenue">Dhanmondi Lakefront Avenue</option>
+                      <option value="Purbachal Smart City Sector 1">Purbachal Smart City Sector 1</option>
+                      <option value="International / Global Enclave">International / Global Enclave</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div>
+                  <label id="form-label-budget" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-2">Target Investment Valuation</label>
+                  <select
+                    id="contact-budget"
+                    class="w-full px-4 py-3 rounded-xl theme-input border focus:border-gold-400 text-sm focus:outline-none transition-colors cursor-pointer num-font">
+                    <option value="Under ৳15 Cr (Under $1.25M)">Under ৳15 Cr (Under $1.25M)</option>
+                    <option value="৳15 Cr – ৳25 Cr ($1.25M – $2.1M)">৳15 Cr – ৳25 Cr ($1.25M – $2.1M)</option>
+                    <option value="৳25 Cr – ৳40 Cr ($2.1M – $3.3M)">৳25 Cr – ৳40 Cr ($2.1M – $3.3M)</option>
+                    <option value="Above ৳40 Cr ($3.3M+ Trophy Tier)">Above ৳40 Cr ($3.3M+ Trophy Tier)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label id="form-label-message" class="block text-xs font-semibold uppercase tracking-wider theme-text-secondary mb-2">Confidential Requirements & Architectural Preferences</label>
+                  <textarea
+                    id="contact-message"
+                    rows="4"
+                    required
+                    placeholder="Specify your desired architectural style, privacy and security parameters, preferred floor level, completion timeline, and NDA requirements..."
+                    class="w-full px-4 py-3 rounded-xl theme-input border focus:border-gold-400 text-sm focus:outline-none transition-colors"
+                  ></textarea>
+                </div>
+
+                <!-- NDA Protocol Checkbox -->
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-white/5 border theme-border">
+                  <input
+                    type="checkbox"
+                    id="contact-nda"
+                    checked
+                    class="mt-1 w-4 h-4 rounded text-gold-500 focus:ring-gold-400 border theme-border cursor-pointer"
+                  />
+                  <label for="contact-nda" id="form-nda-label" class="text-xs theme-text-secondary cursor-pointer leading-relaxed">
+                    I request strict Non-Disclosure Agreement (NDA) protocol prior to confidential asset disclosure.
+                  </label>
+                </div>
+
+                <button
+                  type="submit"
+                  id="contact-submit-btn"
+                  class="btn-gold btn-magnetic w-full py-4 rounded-xl font-bold text-xs uppercase tracking-widest text-navy-950 flex items-center justify-center gap-2 shadow-xl">
+                  <i class="fa-solid fa-lock text-xs"></i>
+                  <span id="contact-submit-btn-text">Request Confidential VIP Consultation</span>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="theme-bg-primary border-t theme-border pt-16 pb-12 theme-text-secondary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b theme-border">
+        
+        <!-- Brand Info -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-4">
+            <span class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/40 flex items-center justify-center text-gold-400">
+              <i class="fa-solid fa-gem text-base"></i>
+            </span>
+            <div class="flex flex-col">
+              <span class="text-2xl font-serif font-bold tracking-wider theme-text-primary">LUMIÈRE</span>
+              <span class="text-[9px] uppercase tracking-[0.25em] text-gold-500 -mt-1 font-semibold">ESTATES</span>
+            </div>
+          </div>
+          <p id="footer-bio" class="text-sm leading-relaxed mb-6 max-w-sm">
+            Lumière Estates is the benchmark in bespoke real estate advisory, offering unparalleled access to the world’s most refined private residences.
+          </p>
+          <div class="flex items-center gap-3 theme-text-primary">
+            <a href="#" class="w-9 h-9 rounded-full bg-white/5 border theme-border flex items-center justify-center hover:bg-gold-500 hover:text-navy-950 transition-colors">
+              <i class="fa-brands fa-linkedin-in text-sm"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full bg-white/5 border theme-border flex items-center justify-center hover:bg-gold-500 hover:text-navy-950 transition-colors">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full bg-white/5 border theme-border flex items-center justify-center hover:bg-gold-500 hover:text-navy-950 transition-colors">
+              <i class="fa-brands fa-facebook-f text-sm"></i>
+            </a>
+            <a href="#" class="w-9 h-9 rounded-full bg-white/5 border theme-border flex items-center justify-center hover:bg-gold-500 hover:text-navy-950 transition-colors">
+              <i class="fa-brands fa-youtube text-sm"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 id="footer-quick-title" class="text-xs uppercase tracking-widest font-bold theme-text-primary mb-4">Quick Navigation</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="#hero" class="hover:text-gold-400 transition-colors">Home</a></li>
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Featured Portfolio</a></li>
+            <li><a href="#categories" class="hover:text-gold-400 transition-colors">Asset Categories</a></li>
+            <li><a href="#about" class="hover:text-gold-400 transition-colors">The Lumière Benchmark</a></li>
+            <li><a href="#showcase-section" class="hover:text-gold-400 transition-colors">Masterpiece Showcase</a></li>
+            <li><a href="#services" class="hover:text-gold-400 transition-colors">Private Advisory</a></li>
+          </ul>
+        </div>
+
+        <!-- Prime Locations -->
+        <div>
+          <h4 id="footer-locations-title" class="text-xs uppercase tracking-widest font-bold theme-text-primary mb-4">Prime Enclaves</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Gulshan 2 Lakefront</a></li>
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Baridhara Diplomatic</a></li>
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Banani Platinum</a></li>
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Dhanmondi Lakefront</a></li>
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Purbachal Sector 1</a></li>
+            <li><a href="#featured" class="hover:text-gold-400 transition-colors">Uttara VIP Model Town</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter Gazette -->
+        <div>
+          <h4 id="footer-news-title" class="text-xs uppercase tracking-widest font-bold theme-text-primary mb-4">Private Market Gazette</h4>
+          <p id="footer-news-desc" class="text-xs leading-relaxed mb-4">
+            Subscribe to receive quarterly off-market reports and confidential investment briefings.
+          </p>
+          <form onsubmit="event.preventDefault(); alert('Subscribed to Lumière Gazette!'); this.reset();" class="space-y-2">
+            <input
+              type="email"
+              required
+              placeholder="Enter your personal email..."
+              class="w-full px-3.5 py-2.5 rounded-xl theme-input border text-xs focus:outline-none focus:border-gold-400"
+            />
+            <button
+              type="submit"
+              id="footer-news-btn"
+              class="w-full py-2.5 rounded-xl bg-gold-500/20 border border-gold/40 hover:bg-gold-500 hover:text-navy-950 text-gold-400 text-xs font-semibold transition-all">
+              Join Registry
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Copyright & Legal -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs gap-4">
+        <p id="footer-copyright" class="num-font">© 2026 Lumière Estates Ltd. All rights reserved. Architectural excellence protected.</p>
+        <div class="flex items-center gap-6">
+          <span id="footer-rera" class="text-gold-500 num-font">Registered Real Estate Advisory #RAJUK-2026-A109</span>
+          <a href="#" id="footer-privacy" class="hover:text-gold-400 transition-colors">Privacy Policy</a>
+          <a href="#" id="footer-terms" class="hover:text-gold-400 transition-colors">Terms of Engagement</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CIRCULAR ROUND SCROLL PROGRESS ICON
+       ========================================================================== -->
+  <div id="circular-scroll-indicator" class="circular-scroll-widget" title="Scroll Progress - Click to Top">
+    <svg class="circular-scroll-svg" viewBox="0 0 100 100">
+      <circle class="circular-scroll-bg-ring" cx="50" cy="50" r="45"></circle>
+      <circle id="circular-scroll-circle" class="circular-scroll-progress-ring" cx="50" cy="50" r="45"></circle>
+    </svg>
+    <div class="circular-scroll-core">
+      <i class="fa-solid fa-arrow-up text-xs"></i>
+      <span id="circular-scroll-percent" class="circular-scroll-pct num-font">0%</span>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       PROPERTY DETAILS MODAL
+       ========================================================================== -->
+  <div id="property-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4 sm:p-6 lg:p-8">
+    <div id="modal-backdrop" class="absolute inset-0 modal-overlay"></div>
+    <div id="modal-container" class="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto glass-card rounded-3xl p-6 sm:p-8 border theme-border shadow-2xl z-10">
+      <!-- Close Button -->
+      <button id="modal-close-btn" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/10 hover:bg-gold-500 hover:text-navy-950 theme-text-primary flex items-center justify-center transition-all z-20">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <!-- Dynamic Modal Content Area -->
+      <div id="modal-dynamic-body">
+        <!-- Rendered via app.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       VIP INVESTMENT & MORTGAGE ROI CALCULATOR MODAL (REBUILT & EXPANDED)
+       ========================================================================== -->
+  <div id="calculator-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
+    <div id="calc-backdrop" class="fixed inset-0 modal-overlay"></div>
+    <div id="calc-container" class="relative w-full max-w-5xl my-auto max-h-[92vh] overflow-y-auto glass-card rounded-3xl p-5 sm:p-8 md:p-9 border theme-border shadow-2xl z-10">
+      
+      <!-- Close Button -->
+      <button id="calc-close-btn" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/10 hover:bg-gold-500 hover:text-navy-950 theme-text-primary flex items-center justify-center transition-all z-20">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <!-- Header & Scope -->
+      <div class="flex items-center gap-3.5 mb-6 pb-4 border-b theme-border">
+        <span class="w-12 h-12 rounded-2xl bg-gold-500/10 text-gold-400 border border-gold/30 flex items-center justify-center text-xl shadow-md flex-shrink-0">
+          <i class="fa-solid fa-calculator"></i>
+        </span>
+        <div class="pr-8">
+          <div class="flex items-center gap-2 mb-1">
+            <span class="text-[10px] uppercase font-bold tracking-widest text-gold-500 px-2.5 py-0.5 rounded-full bg-gold-500/10 border border-gold-500/30">
+              ✦ PRIVATE WEALTH & INVESTMENT SUITE
+            </span>
+          </div>
+          <h3 id="calc-title" class="text-xl sm:text-2xl font-serif font-bold theme-text-primary">
+            VIP Investment & Mortgage Calculator
+          </h3>
+          <p id="calc-subtitle" class="text-xs theme-text-secondary mt-0.5">
+            Model bespoke capital allocation, monthly debt amortization & projected rental yields
+          </p>
+        </div>
+      </div>
+
+      <!-- Main Rebuilt 2-Column Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Left Side: Sliders, Presets & Capital Structure (7 cols) -->
+        <div class="lg:col-span-7 space-y-6">
+          
+          <!-- 1. Asset Valuation -->
+          <div class="p-4 rounded-2xl bg-white/[0.02] border theme-border space-y-3">
+            <div class="flex flex-wrap justify-between items-center gap-2">
+              <span id="calc-label-price" class="font-semibold text-xs uppercase tracking-wider theme-text-secondary">
+                Asset Valuation
+              </span>
+              <span id="calc-display-price" class="text-base font-serif font-bold text-gold-400 num-font px-3 py-1 rounded-lg bg-gold-500/10 border border-gold/30">
+                ৳18.50 Cr ($1.52M)
+              </span>
+            </div>
+
+            <!-- Quick Valuation Preset Chips -->
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="text-[10px] theme-text-secondary font-medium mr-1 uppercase tracking-wider">Presets:</span>
+              <button type="button" class="calc-preset-chip" data-val="100000000">৳10 Cr ($820K)</button>
+              <button type="button" class="calc-preset-chip active" data-val="185000000">৳18.5 Cr ($1.52M)</button>
+              <button type="button" class="calc-preset-chip" data-val="250000000">৳25 Cr ($2.05M)</button>
+              <button type="button" class="calc-preset-chip" data-val="350000000">৳35 Cr ($2.87M)</button>
+            </div>
+
+            <input type="range" id="calc-slider-price" min="50000000" max="400000000" step="5000000" value="185000000" class="w-full accent-gold-500 cursor-pointer">
+            <div class="flex justify-between text-[10px] theme-text-secondary num-font">
+              <span>৳5 Cr ($410K)</span>
+              <span>৳20 Cr ($1.64M)</span>
+              <span>৳40 Cr ($3.28M+)</span>
+            </div>
+          </div>
+
+          <!-- 2. Down Payment & Equity -->
+          <div class="p-4 rounded-2xl bg-white/[0.02] border theme-border space-y-3">
+            <div class="flex flex-wrap justify-between items-center gap-2">
+              <span id="calc-label-down" class="font-semibold text-xs uppercase tracking-wider theme-text-secondary">
+                Equity Down Payment
+              </span>
+              <span id="calc-display-down" class="text-sm font-bold text-gold-400 num-font">
+                25% (৳4.63 Cr)
+              </span>
+            </div>
+
+            <!-- Quick Down Payment Chips -->
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="text-[10px] theme-text-secondary font-medium mr-1 uppercase tracking-wider">Quick:</span>
+              <button type="button" class="calc-down-chip" data-val="20">20% Equity</button>
+              <button type="button" class="calc-down-chip active" data-val="25">25% (Standard)</button>
+              <button type="button" class="calc-down-chip" data-val="35">35% (Conservative)</button>
+              <button type="button" class="calc-down-chip" data-val="50">50% (Balanced)</button>
+            </div>
+
+            <input type="range" id="calc-slider-down" min="15" max="60" step="5" value="25" class="w-full accent-gold-500 cursor-pointer">
+            <div class="flex justify-between text-[10px] theme-text-secondary num-font">
+              <span>15% Institutional Min</span>
+              <span>60% Ultra-Safe Equity</span>
+            </div>
+          </div>
+
+          <!-- 3. Tenure & Rate in Responsive 2-Col Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            
+            <!-- Tenure -->
+            <div class="p-4 rounded-2xl bg-white/[0.02] border theme-border space-y-2.5">
+              <div class="flex justify-between items-center text-xs">
+                <span id="calc-label-tenure" class="font-semibold uppercase tracking-wider theme-text-secondary">
+                  Financing Tenure
+                </span>
+                <span id="calc-display-tenure" class="text-sm font-bold theme-text-primary num-font">
+                  15 Years
+                </span>
+              </div>
+
+              <!-- Quick Tenure Buttons -->
+              <div class="flex items-center gap-1.5 pt-0.5">
+                <button type="button" class="calc-tenure-btn px-2.5 py-1 text-[10px]" data-val="5">5Y</button>
+                <button type="button" class="calc-tenure-btn px-2.5 py-1 text-[10px]" data-val="10">10Y</button>
+                <button type="button" class="calc-tenure-btn px-2.5 py-1 text-[10px] active" data-val="15">15Y</button>
+                <button type="button" class="calc-tenure-btn px-2.5 py-1 text-[10px]" data-val="20">20Y</button>
+                <button type="button" class="calc-tenure-btn px-2.5 py-1 text-[10px]" data-val="25">25Y</button>
+              </div>
+
+              <input type="range" id="calc-slider-tenure" min="5" max="25" step="5" value="15" class="w-full accent-gold-500 cursor-pointer">
+              <div class="flex justify-between text-[10px] theme-text-secondary num-font">
+                <span>5 Years</span>
+                <span>25 Years</span>
+              </div>
+            </div>
+
+            <!-- Rate -->
+            <div class="p-4 rounded-2xl bg-white/[0.02] border theme-border space-y-2.5">
+              <div class="flex justify-between items-center text-xs">
+                <span id="calc-label-rate" class="font-semibold uppercase tracking-wider theme-text-secondary">
+                  Annual Rate
+                </span>
+                <span id="calc-display-rate" class="text-sm font-bold text-gold-400 num-font">
+                  9.50%
+                </span>
+              </div>
+              <div class="text-[10px] theme-text-secondary">Benchmark Private Banking APR</div>
+              <input type="range" id="calc-slider-rate" min="7.0" max="14.0" step="0.25" value="9.5" class="w-full accent-gold-500 cursor-pointer">
+              <div class="flex justify-between text-[10px] theme-text-secondary num-font">
+                <span>7.0% Prime</span>
+                <span>14.0% Max</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Capital Structure Allocation Visual Bar -->
+          <div class="p-4 rounded-2xl bg-white/[0.02] border theme-border space-y-2">
+            <div class="flex justify-between items-center text-xs font-semibold">
+              <span id="calc-bar-down-pct" class="text-gold-400 flex items-center gap-1.5">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-gold-400"></span>
+                <span>25% Equity • ৳4.63 Cr</span>
+              </span>
+              <span id="calc-bar-loan-pct" class="theme-text-secondary flex items-center gap-1.5">
+                <span class="inline-block w-2.5 h-2.5 rounded-full bg-slate-500"></span>
+                <span>75% Bank Loan • ৳13.88 Cr</span>
+              </span>
+            </div>
+            <div class="calc-structure-track">
+              <div id="calc-bar-down-fill" class="calc-bar-equity" style="width: 25%;"></div>
+              <div id="calc-bar-loan-fill" class="calc-bar-debt" style="width: 75%;"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Side: Executive HUD Card & Consultation CTA (5 cols) -->
+        <div class="lg:col-span-5 space-y-5">
+          
+          <div class="p-6 rounded-3xl bg-white/[0.03] border border-gold/40 shadow-xl space-y-5 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-36 h-36 bg-gold-500/10 rounded-full blur-2xl pointer-events-none"></div>
+
+            <div class="flex items-center justify-between pb-3 border-b theme-border">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-chart-pie"></i>
+                <span id="calc-hud-badge">Executive Financial Audit</span>
+              </span>
+              <span class="text-[10px] px-2 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-semibold">
+                Live Model
+              </span>
+            </div>
+
+            <!-- Primary Highlight: Monthly Amortization -->
+            <div class="p-4 rounded-2xl bg-black/20 border theme-border text-center space-y-1">
+              <p id="calc-res-emi-label" class="text-[11px] uppercase tracking-wider theme-text-secondary">
+                Est. Monthly Amortization
+              </p>
+              <p id="calc-res-emi-val" class="text-2xl sm:text-3xl font-serif font-bold text-gold-400 num-font">
+                ৳14,48,250
+              </p>
+              <p id="calc-res-emi-usd" class="text-xs theme-text-secondary num-font">
+                ≈ $11,885 USD / mo
+              </p>
+            </div>
+
+            <!-- Secondary Highlight: Yield & Rental Income -->
+            <div class="p-4 rounded-2xl bg-emerald-500/[0.05] border border-emerald-500/20 text-center space-y-1">
+              <p id="calc-res-yield-label" class="text-[11px] uppercase tracking-wider text-emerald-400/90 font-semibold">
+                Projected Gross Rental Yield
+              </p>
+              <p id="calc-res-yield-val" class="text-2xl sm:text-3xl font-serif font-bold text-emerald-400 num-font">
+                6.8% p.a.
+              </p>
+              <p id="calc-res-rental-val" class="text-xs theme-text-secondary num-font">
+                ৳10,48,000 / mo rental income
+              </p>
+            </div>
+
+            <!-- Key Financial Ledger -->
+            <div class="space-y-2.5 text-xs border-t theme-border pt-3">
+              <div class="flex justify-between items-center">
+                <span id="calc-ledger-price-label" class="theme-text-secondary">Asset Valuation:</span>
+                <strong id="calc-res-total-asset" class="theme-text-primary num-font">৳18.50 Cr</strong>
+              </div>
+              <div class="flex justify-between items-center">
+                <span id="calc-ledger-down-label" class="theme-text-secondary">Equity Down Payment:</span>
+                <strong id="calc-res-down-amt" class="text-gold-400 num-font">৳4.63 Cr</strong>
+              </div>
+              <div class="flex justify-between items-center">
+                <span id="calc-ledger-loan-label" class="theme-text-secondary">Bank Debt Principal:</span>
+                <strong id="calc-res-loan" class="theme-text-primary num-font">৳13.88 Cr</strong>
+              </div>
+              <div class="flex justify-between items-center">
+                <span id="calc-ledger-interest-label" class="theme-text-secondary">Est. Total Interest:</span>
+                <strong id="calc-res-total-interest" class="theme-text-primary num-font">৳12.19 Cr</strong>
+              </div>
+            </div>
+
+            <!-- Consultation Actions -->
+            <div class="space-y-2.5 pt-1">
+              <button id="calc-consult-btn" type="button" class="w-full py-3.5 px-4 rounded-xl btn-gold text-navy-950 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-2 shadow-lg">
+                <i class="fa-solid fa-file-contract"></i>
+                <span id="calc-consult-label">Inquire Bespoke Private Financing</span>
+              </button>
+              
+              <a href="https://wa.me/8801711992001?text=Hello%20Lumiere%20Estates,%20I%20would%20like%20to%20discuss%20bespoke%20financing%20for%20a%20luxury%20property." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl border theme-border hover:bg-white/5 theme-text-primary text-center font-semibold text-xs flex items-center justify-center gap-2 transition-colors">
+                <i class="fa-brands fa-whatsapp text-emerald-400 text-sm"></i>
+                <span>Direct WhatsApp Private Banker</span>
+              </a>
+            </div>
+
+            <!-- Disclaimer Notice -->
+            <p class="text-[10px] theme-text-secondary text-center leading-relaxed">
+              Indicative terms subject to underwriting by partner institutions (Standard Chartered, HSBC & City Bank Alo VIP Wealth).
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="contact-toast" class="fixed bottom-24 right-6 z-50 hidden glass-card p-4 rounded-2xl border border-gold/40 shadow-2xl flex items-center gap-3 max-w-md">
+    <span class="w-9 h-9 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+      <i class="fa-solid fa-check text-sm"></i>
+    </span>
+    <p id="toast-msg" class="text-xs theme-text-primary leading-relaxed">
+      Inquiry received under strict NDA protocol. A Senior Partner will contact you directly within 2 hours.
+    </p>
+  </div>
+
+  <!-- GSAP & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- Application Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

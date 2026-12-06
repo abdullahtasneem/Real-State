@@ -1,0 +1,22 @@
+{
+  "name": "lumiere-luxury-estates",
+  "version": "1.0.0",
+  "description": "Award-winning luxury real estate website with GSAP animations, bilingual English/Bangla support, and Dark/Light modes.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "real-estate",
+    "gsap",
+    "scrolltrigger",
+    "lenis",
+    "tailwind",
+    "luxury",
+    "bilingual",
+    "bangla"
+  ],
+  "author": "Lumière Architectural Group",
+  "license": "MIT"
+}

@@ -1,0 +1,641 @@
+/* ==========================================================================
+   LUMIÈRE ESTATES - Master Stylesheet
+   Fonts: Cormorant Garamond, Hind Siliguri, Plus Jakarta Sans, Cinzel, Space Grotesk
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Hind+Siliguri:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  color-scheme: dark;
+  /* Dark Obsidian Palette (Default) */
+  --bg-primary: #070B14;
+  --bg-secondary: #0B1120;
+  --bg-surface: #0E1626;
+  --bg-surface-elevated: #142036;
+  --bg-surface-glass: rgba(14, 22, 38, 0.88);
+  --card-bg: rgba(14, 22, 38, 0.85);
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-gold: rgba(212, 175, 55, 0.4);
+  --border-gold-glow: rgba(212, 175, 55, 0.7);
+  --text-primary: #FAF8F5;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --gold-primary: #D4AF37;
+  --gold-light: #F3E5AB;
+  --gold-dark: #997C23;
+  --card-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
+  --card-shadow-hover: 0 30px 60px -15px rgba(212, 175, 55, 0.25);
+  --nav-bg: rgba(7, 11, 20, 0.94);
+  --topbar-bg: #05080F;
+  --input-bg: rgba(255, 255, 255, 0.06);
+  --input-border: rgba(255, 255, 255, 0.15);
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-bangla: 'Hind Siliguri', sans-serif;
+  --font-numbers: 'Cinzel', 'Space Grotesk', serif;
+}
+
+/* Light Theme Variables (Comprehensive Light Mode Fix) */
+html.light {
+  color-scheme: light;
+  --bg-primary: #FAF8F5;
+  --bg-secondary: #F3ECE2;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #EDE5D8;
+  --bg-surface-glass: rgba(255, 255, 255, 0.95);
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --border-subtle: rgba(11, 19, 32, 0.12);
+  --border-gold: rgba(184, 147, 38, 0.45);
+  --border-gold-glow: rgba(184, 147, 38, 0.75);
+  --text-primary: #0B1320;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+  --gold-primary: #B89326;
+  --gold-light: #D4AF37;
+  --gold-dark: #8C6D14;
+  --card-shadow: 0 20px 40px -15px rgba(11, 19, 32, 0.08);
+  --card-shadow-hover: 0 30px 60px -15px rgba(184, 147, 38, 0.25);
+  --nav-bg: rgba(250, 248, 245, 0.97);
+  --topbar-bg: #F0E8DC;
+  --input-bg: #FFFFFF;
+  --input-border: rgba(11, 19, 32, 0.15);
+}
+
+/* Base resets & smooth transitions */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* HIDE DEFAULT SIDE SCROLLBAR (Per user requirement) */
+html, body {
+  scrollbar-width: none !important; /* Firefox */
+  -ms-overflow-style: none !important; /* IE/Edge */
+}
+::-webkit-scrollbar {
+  display: none !important; /* Chrome, Safari, Edge */
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+html {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  scroll-behavior: auto;
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Semantic Theme Utility Classes (Ensures Light & Dark Mode 100% Works) */
+.theme-bg-primary {
+  background-color: var(--bg-primary) !important;
+}
+.theme-bg-secondary {
+  background-color: var(--bg-secondary) !important;
+}
+.theme-bg-surface {
+  background-color: var(--bg-surface) !important;
+}
+.theme-text-primary {
+  color: var(--text-primary) !important;
+}
+.theme-text-secondary {
+  color: var(--text-secondary) !important;
+}
+.theme-border {
+  border-color: var(--border-subtle) !important;
+}
+.theme-input {
+  background-color: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text-primary) !important;
+}
+.theme-input::placeholder {
+  color: var(--text-muted) !important;
+}
+
+/* Select & Dropdown Element Form Controls (Dark & Light Theme Fix) */
+select.theme-input {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #0E1626 !important;
+  color: #FAF8F5 !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D4AF37' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 1rem center !important;
+  background-size: 1.1rem 1.1rem !important;
+  padding-right: 2.75rem !important;
+  cursor: pointer;
+}
+
+select.theme-input:focus {
+  border-color: var(--gold-primary) !important;
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.25) !important;
+  outline: none;
+}
+
+html.light select.theme-input {
+  background-color: #FFFFFF !important;
+  color: #0B1320 !important;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B89326' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") !important;
+}
+
+/* Explicit Option styling for Windows Chrome/Edge/Firefox */
+select option {
+  background-color: #0E1626 !important;
+  color: #FAF8F5 !important;
+  padding: 12px 14px;
+  font-size: 0.9rem;
+}
+
+select option:checked,
+select option:hover,
+select option:focus {
+  background-color: #142036 !important;
+  color: #D4AF37 !important;
+}
+
+html.light select option {
+  background-color: #FFFFFF !important;
+  color: #0B1320 !important;
+}
+
+html.light select option:checked,
+html.light select option:hover,
+html.light select option:focus {
+  background-color: #F3ECE2 !important;
+  color: #B89326 !important;
+}
+
+/* Dynamic Font Assignment for Bengali */
+body.lang-bn {
+  font-family: var(--font-bangla) !important;
+}
+
+body.lang-bn h1,
+body.lang-bn h2,
+body.lang-bn h3,
+body.lang-bn h4,
+body.lang-bn .serif-font,
+body.lang-bn .hero-headline {
+  font-family: var(--font-bangla) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+}
+
+/* Hero Headline & Anti-Clipping Typography Clearance */
+.hero-headline {
+  overflow: visible !important;
+  line-height: 1.25 !important;
+  padding: 0.35rem 0.5rem !important;
+}
+
+.hero-title-line {
+  display: block;
+  overflow: visible !important;
+}
+
+/* Extra Height & Padding for Bengali Top Matras & Bottom Descenders */
+body.lang-bn .hero-headline {
+  font-family: var(--font-bangla) !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em;
+  line-height: 1.45 !important;
+  padding-top: 0.6rem !important;
+  padding-bottom: 0.75rem !important;
+}
+
+body.lang-bn .hero-headline .hero-title-line,
+body.lang-bn .hero-headline span {
+  line-height: 1.45 !important;
+  padding-top: 0.18em !important;
+  padding-bottom: 0.28em !important;
+  overflow: visible !important;
+}
+
+/* English Luxury Number Typography */
+.num-font,
+.font-numeric,
+.stat-counter-number,
+.property-price,
+.hero-stat-val,
+.spec-number,
+[data-numeric] {
+  font-family: var(--font-numbers) !important;
+  font-variant-numeric: tabular-nums lining-nums;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+/* Bengali numerals fallback to Hind Siliguri */
+body.lang-bn .num-font,
+body.lang-bn .font-numeric,
+body.lang-bn .stat-counter-number,
+body.lang-bn .property-price,
+body.lang-bn .hero-stat-val,
+body.lang-bn .spec-number {
+  font-family: var(--font-bangla) !important;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+/* Serif Headings */
+.serif-font {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* Gold Gradient Text - Anti-Clipping Breathing Room */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF0CA 0%, #D4AF37 50%, #B88E18 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  padding-top: 0.16em;
+  padding-bottom: 0.22em;
+  margin-top: -0.16em;
+  margin-bottom: -0.22em;
+  overflow: visible !important;
+}
+
+html.light .gold-gradient-text {
+  background: linear-gradient(135deg, #9C720F 0%, #C4982E 50%, #7A5703 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Frosted Glass UI */
+.glass-nav {
+  background: var(--nav-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border-subtle);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-card {
+  background: var(--card-bg) !important;
+  color: var(--text-primary) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: var(--border-gold);
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-5px);
+}
+
+/* Luxury Gold Buttons */
+.btn-gold {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #D4AF37 0%, #C5A028 100%);
+  color: #070B14 !important;
+  font-weight: 700;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+}
+
+.btn-gold:hover {
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-gold::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transition: 0.6s;
+}
+
+.btn-gold:hover::after {
+  left: 100%;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  border: 1px solid var(--border-gold);
+  color: var(--text-primary);
+  transition: all 0.35s ease;
+}
+
+.btn-outline-gold:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+}
+
+/* Parallax Containers */
+.parallax-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.parallax-img {
+  will-change: transform;
+  transform: scale(1.12);
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.group:hover .parallax-img {
+  transform: scale(1.2);
+}
+
+/* Badges & Tags */
+.pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.95rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+  background: rgba(212, 175, 55, 0.12);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-primary);
+}
+
+.property-tag {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: rgba(7, 11, 20, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-gold);
+  color: var(--gold-light);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  z-index: 10;
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+/* Modal Backdrop */
+.modal-overlay {
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(16px);
+}
+
+/* ==========================================================================
+   CIRCULAR ROUND SCROLL PROGRESS ICON (Replaces Ugly Side Scrollbar)
+   ========================================================================== */
+.circular-scroll-widget {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  z-index: 9999;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.45));
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  user-select: none;
+}
+
+.circular-scroll-widget:hover {
+  transform: translateY(-4px) scale(1.08);
+}
+
+.circular-scroll-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.circular-scroll-bg-ring {
+  fill: none;
+  stroke: var(--border-subtle);
+  stroke-width: 4;
+}
+
+.circular-scroll-progress-ring {
+  fill: none;
+  stroke: var(--gold-primary);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-dasharray: 283;
+  stroke-dashoffset: 283;
+  transition: stroke-dashoffset 0.1s linear;
+}
+
+.circular-scroll-core {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--card-bg);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border-gold);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.circular-scroll-core i {
+  font-size: 13px;
+  transition: transform 0.3s ease;
+}
+
+.circular-scroll-widget:hover .circular-scroll-core i {
+  transform: translateY(-2px);
+}
+
+.circular-scroll-pct {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin-top: 2px;
+}
+
+/* Interactive Components: Showcase & VIP Contact Protocol */
+.showcase-lighting-btn {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.showcase-tab-pill {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.showcase-tab-pill:hover {
+  transform: translateY(-2px);
+}
+
+.showcase-thumb-item {
+  cursor: pointer;
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.showcase-thumb-item:hover {
+  transform: translateY(-4px);
+}
+
+.intent-pill-btn {
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.intent-pill-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* Custom Luxury Range Slider Styling (VIP Calculator) */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  background: var(--border-subtle);
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold-primary);
+  border: 2px solid #070B14;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.8);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--gold-primary);
+  border: 2px solid #070B14;
+  box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+  cursor: pointer;
+}
+
+/* VIP ROI Calculator Rebuilt Styles */
+.calc-preset-chip,
+.calc-down-chip,
+.calc-tenure-btn {
+  background: var(--input-bg);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0.4rem 0.85rem;
+  border-radius: 9999px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.calc-preset-chip:hover,
+.calc-down-chip:hover,
+.calc-tenure-btn:hover {
+  border-color: var(--gold-500);
+  color: var(--gold-400);
+  transform: translateY(-1px);
+}
+
+.calc-preset-chip.active,
+.calc-down-chip.active,
+.calc-tenure-btn.active {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.22) 0%, rgba(212, 175, 55, 0.08) 100%) !important;
+  border-color: var(--gold-500) !important;
+  color: var(--gold-400) !important;
+  font-weight: 700 !important;
+  box-shadow: 0 0 14px rgba(212, 175, 55, 0.25);
+}
+
+html.light .calc-preset-chip.active,
+html.light .calc-down-chip.active,
+html.light .calc-tenure-btn.active {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.25) 0%, rgba(212, 175, 55, 0.15) 100%) !important;
+  color: #9C720F !important;
+  border-color: #B88E18 !important;
+}
+
+/* Capital Structure Progress Bar */
+.calc-structure-track {
+  height: 10px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  display: flex;
+}
+
+html.light .calc-structure-track {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.calc-bar-equity {
+  background: linear-gradient(90deg, #F5D77F 0%, #D4AF37 100%);
+  height: 100%;
+  transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.calc-bar-debt {
+  background: linear-gradient(90deg, #1E293B 0%, #334155 100%);
+  height: 100%;
+  transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html.light .calc-bar-debt {
+  background: linear-gradient(90deg, #CBD5E1 0%, #94A3B8 100%);
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
